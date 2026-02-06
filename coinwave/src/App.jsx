@@ -5,6 +5,7 @@ import { HeroStat } from './components/HeroStat';
 import { CryptoList } from './components/CryptoList';
 import { FiatGrid } from './components/FiatGrid';
 import { Converter } from './components/Converter';
+import 'flag-icons/css/flag-icons.min.css';
 
 function App() {
   const { data: fiatData, isLoading: fiatLoading, error: fiatError } = useFiatRates();
